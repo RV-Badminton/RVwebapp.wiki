@@ -10,5 +10,8 @@
 * [웹소켓 구현](./Dev-Guide-Websocket)
 * [JWT 인증](./Dev-Guide-JWT-Authentication)
 
+## 기타 정보
+* [버전 기록 및 계획](./Version-History)
+
 ---
 [메인 페이지로 돌아가기](./README)

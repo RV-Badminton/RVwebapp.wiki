@@ -13,3 +13,6 @@
 1. [API 엔드포인트](./Dev-Guide-API-Endpoints.md)
 2. [웹소켓 구현](./Dev-Guide-Websocket.md)
 3. [JWT 인증](./Dev-Guide-JWT-Authentication.md)
+
+### 기타 정보
+1. [버전 기록 및 계획](./Version-History.md)
